@@ -1,0 +1,6 @@
+{
+  "name": "BEAUTY BRIDGE",
+  "description": "Salon worker attendance tracking with facial recognition check-in/out, work record book scanning (20%/25% commission), automated late deductions, milestone bonuses, and monthly Excel payroll generation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
